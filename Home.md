@@ -24,3 +24,10 @@ docker exec -it nfa_fmis_php ./vendor/bin/drush deploy
 cd /data/sites/fmi-docker
 docker-compose down && docker-compose up -d
 ```
+
+## Backup the database
+To make a db backup
+
+```
+docker exec -it nfa_fmis_php ./vendor/bin/drush sql:dump | gzip > "$(date +"%Y%m%d").sql.gz"
+```
