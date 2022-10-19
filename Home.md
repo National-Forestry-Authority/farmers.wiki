@@ -1,6 +1,10 @@
 # How to deploy to treefarm
 
-## Access the server with the deploy user
+## Access the staging server
+ssh farmers.cambrico.net
+sudo su deploy
+
+## Access the production server with the deploy user
 ssh deploy@154.72.199.254
 
 ## Refresh the codebase
