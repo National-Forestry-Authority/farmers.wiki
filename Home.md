@@ -25,7 +25,7 @@ ssh deploy@154.72.199.254
 ```
 cd /data/sites/fmi-docker/src-nfa-fmis
 git fetch
-git merge origin/master
+git merge origin/main
 ```
 
 ## Deploy Drupal
