@@ -1,4 +1,4 @@
-# How to deploy to treefarm
+# How to deploy to farmers staging environment
 
 ## Access the staging server
 ```
@@ -6,26 +6,12 @@ ssh farmers.cambrico.net
 sudo su deploy
 ```
 
-
 ## Refresh the codebase
 
 ```
 cd /data/sites/fmi-docker/src-nfa-fmis
 git fetch
 git merge origin/staging
-```
-
-## Access the production server with the deploy user
-```
-ssh deploy@154.72.199.254
-```
-
-## Refresh the codebase
-
-```
-cd /data/sites/fmi-docker/src-nfa-fmis
-git fetch
-git merge origin/main
 ```
 
 ## Deploy Drupal
