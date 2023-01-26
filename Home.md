@@ -36,6 +36,8 @@ docker-compose down && docker-compose up -d
 ```
 mc alias set nfa https://s3.eu-central-2.wasabisys.com/  <YOUR-ACCESS-KEY> <YOUR-SECRET-KEY>
 ```
+### List and download backups
+
 * List recent backups with 
 ```
 mc ls nfa/nfa-backup/nfa01.nfa.go.ug/farmers
