@@ -25,7 +25,7 @@ docker exec -it nfa_fmis_php ./vendor/bin/drush deploy
 
 ```
 cd /data/sites/fmi-docker
-docker-compose down && docker-compose up -d
+docker compose down && docker compose up -d
 ```
 
 ## Download a database backup
