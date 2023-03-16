@@ -1,33 +1,3 @@
-# How to deploy to farmers staging environment
-
-## Access the staging server
-```
-ssh farmers.cambrico.net
-sudo su deploy
-```
-
-## Refresh the codebase
-
-```
-cd /data/sites/fmi-docker/src-nfa-fmis
-git fetch
-git merge origin/staging
-```
-
-## Deploy Drupal
-
-```
-docker exec -it nfa_fmis_php composer install
-docker exec -it nfa_fmis_php ./vendor/bin/drush deploy
-```
-
-## Only if needed, reload the containers
-
-```
-cd /data/sites/fmi-docker
-docker compose down && docker compose up -d
-```
-
 ## Download a database backup
 ### Set up access to cloud storage
 * Download Minio IO client MinIO Client from https://github.com/minio/mc
