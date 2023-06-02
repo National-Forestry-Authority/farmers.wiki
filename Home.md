@@ -34,3 +34,6 @@ You can now import the database to drupal using your favourite method, for examp
 ```
 ddev import-db < db.sql
 ```
+
+## Refresh staging database
+https://gitlab.sbit.io/clients/cambrico/-/wikis/backup-reload
