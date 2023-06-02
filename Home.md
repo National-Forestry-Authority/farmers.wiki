@@ -36,4 +36,4 @@ ddev import-db < db.sql
 ```
 
 ## Refresh staging database
-https://gitlab.sbit.io/clients/cambrico/-/wikis/backup-reload
+https://gitlab.sbit.io/clients/cambrico/-/wikis/backup-reload#mysqldump
