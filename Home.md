@@ -36,4 +36,12 @@ ddev import-db < db.sql
 ```
 
 ## Refresh staging database
+We can login to the host machine via ssh with
+```
+ssh cambrico@154.72.199.254
+```
+**Note** for this to work your public cert have to have been uploaded to the host. Ask a Cambrico admin about this.
+
+Next, follow the instructions here to create a backup of production and upload it to staging:
+
 https://gitlab.sbit.io/clients/cambrico/-/wikis/backup-reload#mysqldump
