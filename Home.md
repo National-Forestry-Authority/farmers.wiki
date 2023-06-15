@@ -10,11 +10,11 @@ mc alias set nfa https://s3.eu-central-2.wasabisys.com/  <YOUR-ACCESS-KEY> <YOUR
 
 * List recent backups with 
 ```
-mc ls nfa/nfa-backup/nfa01.nfa.go.ug/farmers
+mc ls nfa/nfa-backup/nfa01.nfa.go.ug/farmers.nfa.go.ug
 ```
 * Choose the backup you want and download it, for example
 ```
-mc cp nfa/nfa-backup/nfa01.nfa.go.ug/farmers/backup-2023-01-26T03-00-00.tar.gz .
+mc cp nfa/nfa-backup/nfa01.nfa.go.ug/farmers.nfa.go.ug/backup-2023-01-26T03-00-00.tar.gz .
 ```
 * Extract the backup files to a backup directory:
 ```
