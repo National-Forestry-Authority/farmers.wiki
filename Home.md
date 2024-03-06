@@ -45,3 +45,5 @@ ssh cambrico@154.72.199.254
 Next, follow the instructions here to create a backup of production and upload it to staging:
 
 https://gitlab.sbit.io/clients/cambrico/-/wikis/backup-reload#mysqldump
+
+[PDF version of instructions](https://github.com/National-Forestry-Authority/farmers/files/14508493/nfa-backup-reload.pdf)
