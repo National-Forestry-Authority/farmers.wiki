@@ -22,7 +22,7 @@ tar xvf backup-2023-01-26T03-00-00.tar.gz
 ```
 * The backup doesn't contain a sql file that can be used to import the db into drupal. To generate a sql file run
 ```
-docker run --rm --name nfa_backup_db -v [absolute-path-to-backup]/db-data:/var/lib/mysql -d mariadb:10.10
+docker run --rm --name nfa_backup_db -v [absolute-path-to-backup]:/var/lib/mysql -e MARIADB_ALLOW_EMPTY_ROOT_PASSWORD=1 -d mariadb:10.10
 ```
 ```
 (docker exec -i nfa_backup_db mysqldump -u drupal -pdrupal drupal) > db.sql
