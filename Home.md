@@ -35,15 +35,33 @@ You can now import the database to drupal using your favourite method, for examp
 ddev import-db < db.sql
 ```
 
-## Refresh staging database
+## On-the-fly Backups
 We can login to the host machine via ssh with
 ```
-ssh cambrico@154.72.199.254
+ssh USERNAME@154.72.199.254
 ```
-**Note** for this to work your public cert have to have been uploaded to the host. Ask a Cambrico admin about this.
+**Note** for this to work your public cert have to have been uploaded to the host. Ask an admin about this.
 
-Next, follow the instructions here to create a backup of production and upload it to staging:
+A user with sudo permissions on docker can use the database containers to pull and load dumps.
 
-https://gitlab.sbit.io/clients/cambrico/-/wikis/backup-reload#mysqldump
+Login to the server with
+```
+ssh USERNAME@154.72.199.254
+```
+
+```
+cd ~
+PROJECT=farmers
+sudo docker exec -it \
+  ${PROJECT}-db-1 \
+    mysqldump -u drupal -pdrupal drupal --opt --single-transaction \
+  > ${PROJECT}_$(date +%Y%m%d).sql
+```
+
+Exit, and use `scp`to download the dump.
+
+```
+scp USERNAME@154.72.199.254:PATH-TO-DUMP-FILE .
+```
 
 [PDF version of instructions](https://github.com/National-Forestry-Authority/farmers/files/14508493/nfa-backup-reload.pdf)
